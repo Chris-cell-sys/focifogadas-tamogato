@@ -1,8 +1,8 @@
 # TippmixPro – ensemble tippek + stake
 
 **Ma (BUÉK):** `2026-12-12` · **csak mai meccsek**  
-**Mai meccsek a listán:** 31  
-**Frissítve (UTC):** `2026-12-12T00:12:12.342124+00:00`  
+**Mai meccsek a listán:** 9  
+**Frissítve (UTC):** `2026-12-12T19:18:43.088635+00:00`  
 **Bankroll:** `100,000 HUF` · stake: **25% Kelly** (max 3%/tipp)  
 **Odds sáv:** `1.8` – `2.1`  
 **Mai value tippek:** 0  
