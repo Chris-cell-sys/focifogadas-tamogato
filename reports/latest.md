@@ -1,8 +1,8 @@
 # TippmixPro – ensemble tippek + stake
 
-**Ma (BUÉK):** `2026-12-24` · **csak mai meccsek**  
+**Ma (BUÉK):** `2026-12-25` · **csak mai meccsek**  
 **Mai meccsek a listán:** 0  
-**Frissítve (UTC):** `2026-12-24T19:24:56.789689+00:00`  
+**Frissítve (UTC):** `2026-12-25T11:20:47.699169+00:00`  
 **Bankroll:** `100,000 HUF` · stake: **25% Kelly** (max 3%/tipp)  
 **Odds sáv:** `1.8` – `2.1`  
 **Mai value tippek:** 0  
@@ -12,17 +12,17 @@
 > **Market** – bookmaker implicit esély · **Value** – ensemble vs piac · **Elite** – egyetértés + edge  
 > Mindig az **aktuális nap** (Budapest) tippjei. Nem pénzügyi tanács.
 
-## Mai top tippek (2026-12-24)
+## Mai top tippek (2026-12-25)
 
-_Ma (2026-12-24) nincs value tipp a 1.8–2.1 sávban._
+_Ma (2026-12-25) nincs value tipp a 1.8–2.1 sávban._
 
-## Mai value tippek (2026-12-24, odds 1.8–2.1)
+## Mai value tippek (2026-12-25, odds 1.8–2.1)
 
 | Kezdés | Meccs | Forma | Tipp | Ensemble | Implied | Edge | Elite | Stake |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | – | _Ma nincs tipp_ | – | – | – | – | – | – | – |
 
-_Ma (2026-12-24) nincs TippmixPro meccs a scrapelt listán._
+_Ma (2026-12-25) nincs TippmixPro meccs a scrapelt listán._
 
 ---
 _Ensemble: stat + xG + form · odds 1.8–2.1 · min. esély 45.0% · bankroll 100000 HUF_
