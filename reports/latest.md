@@ -1,8 +1,8 @@
 # TippmixPro – ensemble tippek + stake
 
 **Ma (BUÉK):** `2026-12-26` · **csak mai meccsek**  
-**Mai meccsek a listán:** 6  
-**Frissítve (UTC):** `2026-12-26T17:56:27.423466+00:00`  
+**Mai meccsek a listán:** 0  
+**Frissítve (UTC):** `2026-12-26T22:38:11.697744+00:00`  
 **Bankroll:** `100,000 HUF` · stake: **25% Kelly** (max 3%/tipp)  
 **Odds sáv:** `1.8` – `2.1`  
 **Mai value tippek:** 0  
@@ -22,11 +22,7 @@ _Ma (2026-12-26) nincs value tipp a 1.8–2.1 sávban._
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | – | _Ma nincs tipp_ | – | – | – | – | – | – | – |
 
-## TippmixPro – mai szorzók (2026-12-26)
-
-| Kezdés | Meccs | 1 | X | 2 | O2.5 | U2.5 | BTTS I | BTTS N |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-26 21:00 (szombat) | Newcastle Manchester – City | 3.75 | 3.9 | 1.99 | 1.52 | 2.44 | 1.47 | 2.6 |
+_Ma (2026-12-26) nincs TippmixPro meccs a scrapelt listán._
 
 ---
 _Ensemble: stat + xG + form · odds 1.8–2.1 · min. esély 45.0% · bankroll 100000 HUF_
