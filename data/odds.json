@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:21:23.851598+00:00",
+  "updated_at": "2026-12-27T22:46:49.306167+00:00",
   "source": "espn + understat + tippmixpro + ensemble-models",
   "today_date": "2026-12-27",
   "today_only": true,
@@ -21,9 +21,9 @@
     "form": 0.3
   },
   "bookmaker": "TippmixPro",
-  "match_count": 2,
-  "today_count": 2,
-  "with_odds": 2,
+  "match_count": 0,
+  "today_count": 0,
+  "with_odds": 0,
   "tippmix_event_count": 312,
   "tippmix_today_count": 1,
   "tippmix_matched_tips": 0,
@@ -5355,96 +5355,5 @@
   "xg_tips_count": 0,
   "xg_tips": [],
   "top_tips": [],
-  "matches": [
-    {
-      "id": "401879195",
-      "league": "eng.1",
-      "sport_title": "Premier League",
-      "commence_time": "2026-12-27T16:30Z",
-      "home_team": "Manchester United",
-      "away_team": "Nottingham Forest",
-      "best_odds": {
-        "Draw": {
-          "bookmaker": "DraftKings",
-          "odds": 3.75,
-          "avg_odds": 3.75,
-          "edge": 1.0,
-          "books_count": 1
-        },
-        "Nottingham Forest": {
-          "bookmaker": "DraftKings",
-          "odds": 3.7,
-          "avg_odds": 3.7,
-          "edge": 1.0,
-          "books_count": 1
-        },
-        "Manchester United": {
-          "bookmaker": "DraftKings",
-          "odds": 1.952,
-          "avg_odds": 1.952,
-          "edge": 1.0,
-          "books_count": 1
-        }
-      },
-      "labels": {
-        "Draw": "X (Döntetlen)",
-        "Nottingham Forest": "2 (Vendég)",
-        "Manchester United": "1 (Hazai)"
-      },
-      "value_bets": [],
-      "bookmaker_count": 1,
-      "kickoff_local": "2026-12-27 17:30",
-      "kickoff_display": "2026-12-27 17:30 (vasárnap)",
-      "is_today": true,
-      "kick_date": "2026-12-27",
-      "on_slate": true,
-      "slate_day": "2026-12-27",
-      "xg_tip": null
-    },
-    {
-      "id": "401878735",
-      "league": "eng.1",
-      "sport_title": "Premier League",
-      "commence_time": "2026-12-27T19:00Z",
-      "home_team": "Crystal Palace",
-      "away_team": "Arsenal",
-      "best_odds": {
-        "Crystal Palace": {
-          "bookmaker": "DraftKings",
-          "odds": 7.5,
-          "avg_odds": 7.5,
-          "edge": 1.0,
-          "books_count": 1
-        },
-        "Draw": {
-          "bookmaker": "DraftKings",
-          "odds": 4.6,
-          "avg_odds": 4.6,
-          "edge": 1.0,
-          "books_count": 1
-        },
-        "Arsenal": {
-          "bookmaker": "DraftKings",
-          "odds": 1.435,
-          "avg_odds": 1.435,
-          "edge": 1.0,
-          "books_count": 1
-        }
-      },
-      "labels": {
-        "Crystal Palace": "1 (Hazai)",
-        "Draw": "X (Döntetlen)",
-        "Arsenal": "2 (Vendég)"
-      },
-      "value_bets": [],
-      "bookmaker_count": 1,
-      "kickoff_local": "2026-12-27 20:00",
-      "kickoff_display": "2026-12-27 20:00 (vasárnap)",
-      "is_today": true,
-      "kick_date": "2026-12-27",
-      "on_slate": true,
-      "slate_day": "2026-12-27",
-      "xg_tip": null
-    }
-  ]
+  "matches": []
 }
