@@ -2,7 +2,7 @@
 
 **Ma (BUÉK):** `2026-12-31` · **csak mai meccsek**  
 **Mai meccsek a listán:** 0  
-**Frissítve (UTC):** `2026-12-31T11:57:18.415574+00:00`  
+**Frissítve (UTC):** `2026-12-31T20:25:20.548533+00:00`  
 **Bankroll:** `100,000 HUF` · stake: **25% Kelly** (max 3%/tipp)  
 **Odds sáv:** `1.8` – `2.1`  
 **Mai value tippek:** 0  
