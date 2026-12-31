@@ -1,8 +1,8 @@
 # TippmixPro – ensemble tippek + stake
 
-**Ma (BUÉK):** `2026-12-30` · **csak mai meccsek**  
-**Mai meccsek a listán:** 7  
-**Frissítve (UTC):** `2026-12-30T20:03:56.755219+00:00`  
+**Ma (BUÉK):** `2026-12-31` · **csak mai meccsek**  
+**Mai meccsek a listán:** 0  
+**Frissítve (UTC):** `2026-12-31T11:57:18.415574+00:00`  
 **Bankroll:** `100,000 HUF` · stake: **25% Kelly** (max 3%/tipp)  
 **Odds sáv:** `1.8` – `2.1`  
 **Mai value tippek:** 0  
@@ -12,21 +12,17 @@
 > **Market** – bookmaker implicit esély · **Value** – ensemble vs piac · **Elite** – egyetértés + edge  
 > Mindig az **aktuális nap** (Budapest) tippjei. Nem pénzügyi tanács.
 
-## Mai top tippek (2026-12-30)
+## Mai top tippek (2026-12-31)
 
-_Ma (2026-12-30) nincs value tipp a 1.8–2.1 sávban._
+_Ma (2026-12-31) nincs value tipp a 1.8–2.1 sávban._
 
-## Mai value tippek (2026-12-30, odds 1.8–2.1)
+## Mai value tippek (2026-12-31, odds 1.8–2.1)
 
 | Kezdés | Meccs | Forma | Tipp | Ensemble | Implied | Edge | Elite | Stake |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | – | _Ma nincs tipp_ | – | – | – | – | – | – | – |
 
-## TippmixPro – mai szorzók (2026-12-30)
-
-| Kezdés | Meccs | 1 | X | 2 | O2.5 | U2.5 | BTTS I | BTTS N |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-30 21:15 (szerda) | Ipswich – Chelsea | 5 | 3.75 | 1.73 | 1.79 | 1.97 | 1.76 | 2 |
+_Ma (2026-12-31) nincs TippmixPro meccs a scrapelt listán._
 
 ---
 _Ensemble: stat + xG + form · odds 1.8–2.1 · min. esély 45.0% · bankroll 100000 HUF_
