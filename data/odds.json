@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T20:25:20.548533+00:00",
+  "updated_at": "2027-01-01T12:13:01.309280+00:00",
   "source": "espn + understat + tippmixpro + ensemble-models",
-  "today_date": "2026-12-31",
+  "today_date": "2027-01-01",
   "today_only": true,
   "odds_band": [
     1.8,
@@ -21,11 +21,11 @@
     "form": 0.3
   },
   "bookmaker": "TippmixPro",
-  "match_count": 0,
-  "today_count": 0,
-  "with_odds": 0,
+  "match_count": 13,
+  "today_count": 13,
+  "with_odds": 13,
   "tippmix_event_count": 297,
-  "tippmix_today_count": 0,
+  "tippmix_today_count": 10,
   "tippmix_matched_tips": 0,
   "tippmix_events": [
     {
@@ -5050,9 +5050,766 @@
       "source": "tippmixpro"
     }
   ],
-  "tippmix_today": [],
+  "tippmix_today": [
+    {
+      "home_team": "Leeds",
+      "away_team": "Everton",
+      "teams_raw": "Leeds Everton",
+      "date": "01.01",
+      "time": "21:00",
+      "odds_1": 1.82,
+      "odds_x": 3.65,
+      "odds_2": 4.6,
+      "over_25": 2.05,
+      "under_25": 1.73,
+      "btts_yes": 1.89,
+      "btts_no": 1.83,
+      "kickoff_local": "01.01 21:00",
+      "commence_time": "2027-01-01T21:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Wycombe",
+      "away_team": "Leicester",
+      "teams_raw": "Wycombe Leicester",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 2.9,
+      "odds_x": 3.7,
+      "odds_2": 2.24,
+      "over_25": 1.56,
+      "under_25": 2.29,
+      "btts_yes": 1.49,
+      "btts_no": 2.46,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Blackpool",
+      "away_team": "Doncaster",
+      "teams_raw": "Blackpool Doncaster",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 2.9,
+      "odds_x": 3.55,
+      "odds_2": 2.3,
+      "over_25": 1.69,
+      "under_25": 2.05,
+      "btts_yes": 1.57,
+      "btts_no": 2.26,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Wigan",
+      "away_team": "Bradford",
+      "teams_raw": "Wigan Bradford",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 3.1,
+      "odds_x": 3.25,
+      "odds_2": 2.29,
+      "over_25": 2.13,
+      "under_25": 1.64,
+      "btts_yes": 1.85,
+      "btts_no": 1.86,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Barnsley Notts",
+      "away_team": "County",
+      "teams_raw": "Barnsley Notts County",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 2.61,
+      "odds_x": 3.5,
+      "odds_2": 2.52,
+      "over_25": 1.69,
+      "under_25": 2.05,
+      "btts_yes": 1.56,
+      "btts_no": 2.3,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Wimbledon",
+      "away_team": "Peterborough",
+      "teams_raw": "Wimbledon Peterborough",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 3,
+      "odds_x": 3.55,
+      "odds_2": 2.24,
+      "over_25": 1.69,
+      "under_25": 2.06,
+      "btts_yes": 1.57,
+      "btts_no": 2.26,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Bromley",
+      "away_team": "Stevenage",
+      "teams_raw": "Bromley Stevenage",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 3.1,
+      "odds_x": 3.3,
+      "odds_2": 2.28,
+      "over_25": 2.05,
+      "under_25": 1.69,
+      "btts_yes": 1.8,
+      "btts_no": 1.91,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Leyton Oxford",
+      "away_team": "Utd.",
+      "teams_raw": "Leyton Oxford Utd.",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 2.7,
+      "odds_x": 3.5,
+      "odds_2": 2.45,
+      "over_25": 1.72,
+      "under_25": 2.02,
+      "btts_yes": 1.57,
+      "btts_no": 2.26,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Sheffield Wed.",
+      "away_team": "Huddersfield",
+      "teams_raw": "Sheffield Wed. Huddersfield",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 3.15,
+      "odds_x": 3.55,
+      "odds_2": 2.14,
+      "over_25": 1.69,
+      "under_25": 2.05,
+      "btts_yes": 1.58,
+      "btts_no": 2.25,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    },
+    {
+      "home_team": "Reading Milton",
+      "away_team": "Keynes Dons",
+      "teams_raw": "Reading Milton Keynes Dons",
+      "date": "01.01",
+      "time": "16:00",
+      "odds_1": 1.86,
+      "odds_x": 3.7,
+      "odds_2": 3.9,
+      "over_25": 1.64,
+      "under_25": 2.14,
+      "btts_yes": 1.59,
+      "btts_no": 2.22,
+      "kickoff_local": "01.01 16:00",
+      "commence_time": "2027-01-01T16:00:00+01:00",
+      "source": "tippmixpro"
+    }
+  ],
   "xg_tips_count": 0,
   "xg_tips": [],
   "top_tips": [],
-  "matches": []
+  "matches": [
+    {
+      "id": "401879660",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T12:30Z",
+      "home_team": "Millwall",
+      "away_team": "Wolverhampton Wanderers",
+      "best_odds": {
+        "Wolverhampton Wanderers": {
+          "bookmaker": "DraftKings",
+          "odds": 2.15,
+          "avg_odds": 2.15,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.4,
+          "avg_odds": 3.4,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Millwall": {
+          "bookmaker": "DraftKings",
+          "odds": 3.5,
+          "avg_odds": 3.5,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Wolverhampton Wanderers": "2 (Vendég)",
+        "Draw": "X (Döntetlen)",
+        "Millwall": "1 (Hazai)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 13:30",
+      "kickoff_display": "2027-01-01 13:30 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879665",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Birmingham City",
+      "away_team": "Portsmouth",
+      "best_odds": {
+        "Portsmouth": {
+          "bookmaker": "DraftKings",
+          "odds": 5.0,
+          "avg_odds": 5.0,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.8,
+          "avg_odds": 3.8,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Birmingham City": {
+          "bookmaker": "DraftKings",
+          "odds": 1.714,
+          "avg_odds": 1.714,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Portsmouth": "2 (Vendég)",
+        "Draw": "X (Döntetlen)",
+        "Birmingham City": "1 (Hazai)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879664",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Bristol City",
+      "away_team": "West Ham United",
+      "best_odds": {
+        "West Ham United": {
+          "bookmaker": "DraftKings",
+          "odds": 1.667,
+          "avg_odds": 1.667,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Bristol City": {
+          "bookmaker": "DraftKings",
+          "odds": 5.0,
+          "avg_odds": 5.0,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 4.0,
+          "avg_odds": 4.0,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "West Ham United": "2 (Vendég)",
+        "Bristol City": "1 (Hazai)",
+        "Draw": "X (Döntetlen)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879662",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Derby County",
+      "away_team": "Blackburn Rovers",
+      "best_odds": {
+        "Derby County": {
+          "bookmaker": "DraftKings",
+          "odds": 2.4,
+          "avg_odds": 2.4,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Blackburn Rovers": {
+          "bookmaker": "DraftKings",
+          "odds": 3.0,
+          "avg_odds": 3.0,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.35,
+          "avg_odds": 3.35,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Derby County": "1 (Hazai)",
+        "Blackburn Rovers": "2 (Vendég)",
+        "Draw": "X (Döntetlen)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879661",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Middlesbrough",
+      "away_team": "Preston North End",
+      "best_odds": {
+        "Middlesbrough": {
+          "bookmaker": "DraftKings",
+          "odds": 1.364,
+          "avg_odds": 1.364,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 5.5,
+          "avg_odds": 5.5,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Preston North End": {
+          "bookmaker": "DraftKings",
+          "odds": 8.0,
+          "avg_odds": 8.0,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Middlesbrough": "1 (Hazai)",
+        "Draw": "X (Döntetlen)",
+        "Preston North End": "2 (Vendég)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879659",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Norwich City",
+      "away_team": "Lincoln City",
+      "best_odds": {
+        "Norwich City": {
+          "bookmaker": "DraftKings",
+          "odds": 1.714,
+          "avg_odds": 1.714,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Lincoln City": {
+          "bookmaker": "DraftKings",
+          "odds": 4.6,
+          "avg_odds": 4.6,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 4.0,
+          "avg_odds": 4.0,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Norwich City": "1 (Hazai)",
+        "Lincoln City": "2 (Vendég)",
+        "Draw": "X (Döntetlen)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879658",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Southampton",
+      "away_team": "Cardiff City",
+      "best_odds": {
+        "Southampton": {
+          "bookmaker": "DraftKings",
+          "odds": 1.952,
+          "avg_odds": 1.952,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 4.2,
+          "avg_odds": 4.2,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Cardiff City": {
+          "bookmaker": "DraftKings",
+          "odds": 3.35,
+          "avg_odds": 3.35,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Southampton": "1 (Hazai)",
+        "Draw": "X (Döntetlen)",
+        "Cardiff City": "2 (Vendég)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879657",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Swansea City",
+      "away_team": "Charlton Athletic",
+      "best_odds": {
+        "Charlton Athletic": {
+          "bookmaker": "DraftKings",
+          "odds": 5.5,
+          "avg_odds": 5.5,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 4.2,
+          "avg_odds": 4.2,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Swansea City": {
+          "bookmaker": "DraftKings",
+          "odds": 1.588,
+          "avg_odds": 1.588,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Charlton Athletic": "2 (Vendég)",
+        "Draw": "X (Döntetlen)",
+        "Swansea City": "1 (Hazai)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401880562",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Watford",
+      "away_team": "Queens Park Rangers",
+      "best_odds": {
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.6,
+          "avg_odds": 3.6,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Watford": {
+          "bookmaker": "DraftKings",
+          "odds": 2.9,
+          "avg_odds": 2.9,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Queens Park Rangers": {
+          "bookmaker": "DraftKings",
+          "odds": 2.35,
+          "avg_odds": 2.35,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Draw": "X (Döntetlen)",
+        "Watford": "1 (Hazai)",
+        "Queens Park Rangers": "2 (Vendég)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401880563",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "West Bromwich Albion",
+      "away_team": "Stoke City",
+      "best_odds": {
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.35,
+          "avg_odds": 3.35,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Stoke City": {
+          "bookmaker": "DraftKings",
+          "odds": 3.45,
+          "avg_odds": 3.45,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "West Bromwich Albion": {
+          "bookmaker": "DraftKings",
+          "odds": 2.2,
+          "avg_odds": 2.2,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Draw": "X (Döntetlen)",
+        "Stoke City": "2 (Vendég)",
+        "West Bromwich Albion": "1 (Hazai)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401880564",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00Z",
+      "home_team": "Wrexham",
+      "away_team": "Bolton Wanderers",
+      "best_odds": {
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.4,
+          "avg_odds": 3.4,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Wrexham": {
+          "bookmaker": "DraftKings",
+          "odds": 2.1,
+          "avg_odds": 2.1,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Bolton Wanderers": {
+          "bookmaker": "DraftKings",
+          "odds": 3.65,
+          "avg_odds": 3.65,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Draw": "X (Döntetlen)",
+        "Wrexham": "1 (Hazai)",
+        "Bolton Wanderers": "2 (Vendég)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 16:00",
+      "kickoff_display": "2027-01-01 16:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879663",
+      "league": "eng.2",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T17:30Z",
+      "home_team": "Burnley",
+      "away_team": "Sheffield United",
+      "best_odds": {
+        "Sheffield United": {
+          "bookmaker": "DraftKings",
+          "odds": 2.25,
+          "avg_odds": 2.25,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.35,
+          "avg_odds": 3.35,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Burnley": {
+          "bookmaker": "DraftKings",
+          "odds": 3.25,
+          "avg_odds": 3.25,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Sheffield United": "2 (Vendég)",
+        "Draw": "X (Döntetlen)",
+        "Burnley": "1 (Hazai)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 18:30",
+      "kickoff_display": "2027-01-01 18:30 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    },
+    {
+      "id": "401879182",
+      "league": "eng.1",
+      "sport_title": "Premier League",
+      "commence_time": "2027-01-01T20:00Z",
+      "home_team": "Leeds United",
+      "away_team": "Everton",
+      "best_odds": {
+        "Draw": {
+          "bookmaker": "DraftKings",
+          "odds": 3.5,
+          "avg_odds": 3.5,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Leeds United": {
+          "bookmaker": "DraftKings",
+          "odds": 1.833,
+          "avg_odds": 1.833,
+          "edge": 1.0,
+          "books_count": 1
+        },
+        "Everton": {
+          "bookmaker": "DraftKings",
+          "odds": 4.6,
+          "avg_odds": 4.6,
+          "edge": 1.0,
+          "books_count": 1
+        }
+      },
+      "labels": {
+        "Draw": "X (Döntetlen)",
+        "Leeds United": "1 (Hazai)",
+        "Everton": "2 (Vendég)"
+      },
+      "value_bets": [],
+      "bookmaker_count": 1,
+      "kickoff_local": "2027-01-01 21:00",
+      "kickoff_display": "2027-01-01 21:00 (péntek)",
+      "is_today": true,
+      "kick_date": "2027-01-01",
+      "on_slate": true,
+      "slate_day": "2027-01-01",
+      "xg_tip": null
+    }
+  ]
 }
